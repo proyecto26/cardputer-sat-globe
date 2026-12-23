@@ -1,0 +1,14 @@
+cardputer-sat-globe
+Copyright 2026 Proyecto 26
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The screen frame (header, key-hint bar, colours) and key handling are adapted
+from hello_cardputer.py in "m5stack"
+(https://github.com/moremas/build-with-claude), under the Apache License,
+Version 2.0, whose notice reads:
+
+    m5stack
+    Copyright 2026 MAS Event + Design, LLC
+
+Unofficial project. Not affiliated with or endorsed by M5Stack.
