@@ -78,8 +78,9 @@ does not include where you are.
 
 The app turns Bluetooth off to free memory. Leaving it restarts the Cardputer, which brings Bluetooth back.
 
-**Tested on** a Cardputer-ADV with a custom launcher that lists `/flash/apps`. Not tried yet: UIFlow's own app list,
-and the original Cardputer.
+**Tested on** a Cardputer-ADV with the launcher from
+[cardputer-ai-plugin](https://github.com/proyecto26/cardputer-ai-plugin). Not tried yet: UIFlow's own app list, and the
+original Cardputer.
 
 ## Change it
 
